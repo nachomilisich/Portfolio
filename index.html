@@ -45,77 +45,120 @@
       </section>
 
       <section class="projects-section" id="projects" aria-labelledby="projects-title">
-        <div class="section-heading">
-          <p class="eyebrow">Trabajos seleccionados</p>
+        <div class="projects-topline">
+          <p class="availability">Disponible para nuevos proyectos</p>
+          <p class="eyebrow">Scroll horizontal</p>
           <h2 id="projects-title">Proyectos</h2>
-        </div>
-
-        <div class="project-stage" aria-hidden="true">
-          <div class="preview is-active" data-preview="landing">
-            <div class="preview-bar"></div>
-            <div class="preview-grid">
-              <span></span>
-              <span></span>
-              <span></span>
-              <span></span>
-            </div>
-            <div class="preview-panel"></div>
-          </div>
-          <div class="preview" data-preview="commerce">
-            <div class="preview-card tall"></div>
-            <div class="preview-card"></div>
-            <div class="preview-card wide"></div>
-          </div>
-          <div class="preview" data-preview="dashboard">
-            <div class="preview-chart"></div>
-            <div class="preview-table">
-              <span></span>
-              <span></span>
-              <span></span>
-              <span></span>
-            </div>
-          </div>
-          <div class="preview" data-preview="motion">
-            <div class="preview-orbit"></div>
-            <div class="preview-orbit small"></div>
-            <div class="preview-line"></div>
+          <div class="carousel-actions" aria-label="Controles de proyectos">
+            <button class="carousel-button" type="button" data-direction="-1" aria-label="Proyecto anterior">
+              <span aria-hidden="true">←</span>
+            </button>
+            <button class="carousel-button" type="button" data-direction="1" aria-label="Proyecto siguiente">
+              <span aria-hidden="true">→</span>
+            </button>
           </div>
         </div>
 
-        <ol class="project-list">
-          <li>
-            <a class="project-link is-active" href="#" data-project="landing">
-              <span class="project-number">01</span>
-              <span class="project-name">Landing comercial</span>
-              <span class="project-type">UI / Desarrollo</span>
-              <span class="project-year">2026</span>
-            </a>
-          </li>
-          <li>
-            <a class="project-link" href="#" data-project="commerce">
-              <span class="project-number">02</span>
-              <span class="project-name">Tienda online</span>
-              <span class="project-type">Ecommerce</span>
-              <span class="project-year">2025</span>
-            </a>
-          </li>
-          <li>
-            <a class="project-link" href="#" data-project="dashboard">
-              <span class="project-number">03</span>
-              <span class="project-name">Panel administrativo</span>
-              <span class="project-type">Dashboard</span>
-              <span class="project-year">2025</span>
-            </a>
-          </li>
-          <li>
-            <a class="project-link" href="#" data-project="motion">
-              <span class="project-number">04</span>
-              <span class="project-name">Experiencia interactiva</span>
-              <span class="project-type">Motion / Web</span>
-              <span class="project-year">2024</span>
-            </a>
-          </li>
-        </ol>
+        <div class="projects-carousel" tabindex="0" aria-label="Carrusel de proyectos">
+          <article
+            class="project-slide is-active"
+            data-title="Landing comercial"
+            data-index="01"
+            data-year="2026"
+            data-type="UI / Desarrollo"
+            data-stack="HTML, CSS, JavaScript"
+          >
+            <div class="project-shot shot-landing" aria-hidden="true">
+              <div class="shot-nav"></div>
+              <div class="shot-copy"></div>
+              <div class="shot-cta"></div>
+              <div class="shot-image"></div>
+            </div>
+            <div class="slide-caption">
+              <span>Landing comercial</span>
+              <span>UI / Desarrollo</span>
+            </div>
+          </article>
+
+          <article
+            class="project-slide"
+            data-title="Tienda online"
+            data-index="02"
+            data-year="2025"
+            data-type="Ecommerce"
+            data-stack="React, CSS, Checkout UI"
+          >
+            <div class="project-shot shot-commerce" aria-hidden="true">
+              <div class="product-card"></div>
+              <div class="product-card featured"></div>
+              <div class="product-sidebar"></div>
+            </div>
+            <div class="slide-caption">
+              <span>Tienda online</span>
+              <span>Ecommerce</span>
+            </div>
+          </article>
+
+          <article
+            class="project-slide"
+            data-title="Panel administrativo"
+            data-index="03"
+            data-year="2025"
+            data-type="Dashboard"
+            data-stack="React, Charts, Responsive UI"
+          >
+            <div class="project-shot shot-dashboard" aria-hidden="true">
+              <div class="dash-sidebar"></div>
+              <div class="dash-chart"></div>
+              <div class="dash-list">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+            <div class="slide-caption">
+              <span>Panel administrativo</span>
+              <span>Dashboard</span>
+            </div>
+          </article>
+
+          <article
+            class="project-slide"
+            data-title="Experiencia interactiva"
+            data-index="04"
+            data-year="2024"
+            data-type="Motion / Web"
+            data-stack="JavaScript, Animation, UI"
+          >
+            <div class="project-shot shot-motion" aria-hidden="true">
+              <div class="motion-ring"></div>
+              <div class="motion-ring small"></div>
+              <div class="motion-line"></div>
+            </div>
+            <div class="slide-caption">
+              <span>Experiencia interactiva</span>
+              <span>Motion / Web</span>
+            </div>
+          </article>
+        </div>
+
+        <footer class="project-meta" aria-live="polite">
+          <p class="identity">
+            <strong>Nacho Milisich</strong>
+            <span>Frontend Developer</span>
+          </p>
+          <div class="project-progress" aria-hidden="true">
+            <span class="is-active"></span>
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="active-project">
+            <span class="active-project-kicker" data-active-index>01 / 2026</span>
+            <strong data-active-title>Landing comercial</strong>
+            <span data-active-detail>UI / Desarrollo · HTML, CSS, JavaScript</span>
+          </div>
+        </footer>
       </section>
 
       <section class="about-section" id="about" aria-labelledby="about-title">

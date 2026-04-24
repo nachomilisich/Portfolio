@@ -8,13 +8,13 @@ Este repositorio va a contener una pagina de portfolio para mostrar trabajos, ex
 
 ## Estado
 
-Primera version estatica del portfolio, inspirada en referencias editoriales de creative developers: lista de proyectos protagonista, navegacion simple e interacciones visuales.
+Primera version estatica del portfolio, inspirada en referencias editoriales de creative developers: carrusel horizontal de proyectos, navegacion simple e interacciones visuales.
 
 ## Estructura
 
 - `index.html`: estructura principal.
 - `styles.css`: estilos responsive e identidad visual.
-- `script.js`: interaccion de previews para proyectos.
+- `script.js`: interaccion del carrusel horizontal de proyectos.
 
 ## Uso local
 
