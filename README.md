@@ -1,4 +1,4 @@
-# Portfolio Web
+# Nacho Milisich | Portfolio Web
 
 Portfolio personal de proyectos web frontend.
 
@@ -8,11 +8,14 @@ Este repositorio va a contener una pagina de portfolio para mostrar trabajos, ex
 
 ## Estado
 
-Configuracion inicial del repositorio. La implementacion del sitio se definira en la siguiente etapa.
+Primera version estatica del portfolio, inspirada en referencias editoriales de creative developers: lista de proyectos protagonista, navegacion simple e interacciones visuales.
 
-## Estructura prevista
+## Estructura
 
-- Pagina principal con presentacion profesional.
-- Seccion de proyectos destacados.
-- Detalle visual de trabajos y tecnologias usadas.
-- Contacto y enlaces profesionales.
+- `index.html`: estructura principal.
+- `styles.css`: estilos responsive e identidad visual.
+- `script.js`: interaccion de previews para proyectos.
+
+## Uso local
+
+Abrir `index.html` en el navegador.
